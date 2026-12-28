@@ -1,0 +1,183 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPjWvogrZ8W6QFBVkgOHcPL"
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5U8gPDsLyKcN",
+        "outputId": "55251664-717a-4c94-f302-caff8b87cbbc"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   NVIDIA AI CHALLENGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: Akilesh.M\n",
+            "Enter your college name: bannari amman institute of technology\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: Akilesh.M\n",
+            "College: bannari amman institute of technology\n",
+            "\n",
+            "Python environment is working!\n",
+            "First baseline program completed successfully.\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   NVIDIA AI CHALLENGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nPython environment is working!\")\n",
+        "print(\"First baseline program completed successfully.\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     IBM CALL FOR CODE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nIBM WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First IBM program completed successfully!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Q6KttR4iz-1H",
+        "outputId": "40c2b3db-2089-469d-9395-72893b31a673"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     IBM CALL FOR CODE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: Akilesh.M\n",
+            "Enter your college name: bannari amman institute of technology\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: Akilesh.M\n",
+            "College: bannari amman institute of technology\n",
+            "\n",
+            "IBM WEEK 1 BASELINE PROGRAM\n",
+            "---------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First IBM program completed successfully!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   INTEL STUDENT AI & EDGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nINTEL STUDENT AI & EDGE - BASELINE PROGRAM\")\n",
+        "print(\"------------------------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"AI & Edge Computing baseline assessment: 4/5\")\n",
+        "print(\"First Intel Student AI & Edge program completed successfully!\")\n",
+        "\n",
+        "print(\"\\n===================================\")\n",
+        "print(\"       WELCOME TO INTEL AI & EDGE\")\n",
+        "print(\"===================================\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oc0TEkmE1Y9m",
+        "outputId": "1ccceb7a-10eb-429f-c4f6-d45d3053d1cf"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   INTEL STUDENT AI & EDGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: Akilesh.M\n",
+            "Enter your college name: bannari amman institute of technology\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: Akilesh.M\n",
+            "College: bannari amman institute of technology\n",
+            "\n",
+            "INTEL STUDENT AI & EDGE - BASELINE PROGRAM\n",
+            "------------------------------------------\n",
+            "Python environment is working!\n",
+            "AI & Edge Computing baseline assessment: 4/5\n",
+            "First Intel Student AI & Edge program completed successfully!\n",
+            "\n",
+            "===================================\n",
+            "       WELCOME TO INTEL AI & EDGE\n",
+            "===================================\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
